@@ -1,0 +1,6 @@
+{
+  "name": "NutriGuide AI",
+  "description": "Trợ lý AI kiến thức dinh dưỡng, đọc nhãn thực phẩm, thực đơn cân bằng và phương pháp học tốt ngành Khoa học Sức khoẻ – Điều dưỡng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
